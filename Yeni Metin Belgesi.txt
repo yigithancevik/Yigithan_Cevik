@@ -1,0 +1,1 @@
+kodun çalışması için main.py ve stop_sign_dataset dosyalarının aynı dosya içerisinde bulunması gerekiyor. 
